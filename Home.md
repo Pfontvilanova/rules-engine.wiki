@@ -20,6 +20,8 @@ now you can try 30%, 40% again 25% 30% 55% 75% 60% 80% 98%, and each time you wi
 if you want again the menu, you must write mainmenu in the prompt.
 
 that's all by the moment.
+
+Salut i Forth al canut!
  
  
 
