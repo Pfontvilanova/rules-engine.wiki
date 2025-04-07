@@ -17,7 +17,7 @@ then you write SIMULATION.
 The system will ask you the level of reservoir, you can start with 10 ( means 10%) and then you will see the result.
 now you can try 30%, 40% again 25% 30% 55% 75% 60% 80% 98%, and each time you will see the action with the pumps.
 
-if you want again the menu, you must write mailmen in the prompt.
+if you want again the menu, you must write mainmenu in the prompt.
 
 that's all by the moment.
  
