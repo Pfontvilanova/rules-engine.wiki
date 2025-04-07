@@ -6,9 +6,9 @@ how to use it:
 By now is not fully functional, you cmust do the following,
 1. choose option 1 ( no enter necessary) and you will get small information
 2. choose option 2 ( without intro) and enter the rules. the program ask for
-    Priority... you must enter 1, first time, then 2, then 3, ...until 5
-    name of condition... first condition you must enter _is-empty_, then _low-level_, then _medium-level_ then _high-level_ finally _full_
-    name of action... first action you write _load_, then _adlusting1_, then _adjusting2_ then _adjusting3_ then _toempty_
+    - Priority... you must enter 1, first time, then 2, then 3, ...until 5
+    - name of condition... first condition you must enter _is-empty_, then _low-level_, then _medium-level_ then _high-level_ finally _full_
+    - name of action... first action you write _load_, then _adlusting1_, then _adjusting2_ then _adjusting3_ then _toempty_
 3. you choose option show rules. you will se the rules registered. if someone not good you can enter again the rule with the same priority number
 
 4. you choose option 5. Exit. you go to forth prompt
