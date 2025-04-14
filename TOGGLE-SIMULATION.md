@@ -1,4 +1,4 @@
-# INFERENECES ENGINE SPEED
+# INFERENCES ENGINE SPEED
 
 in this section we make the calculation of the speed of do inferences.
 We use the same rules compiler  and we introduce only two rules
